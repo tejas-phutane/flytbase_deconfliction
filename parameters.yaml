@@ -1,0 +1,22 @@
+# FlytBase Deconfliction System - Configuration Parameters
+#
+# This file contains all tunable parameters for the deconfliction service.
+# Modify these values to adjust behavior for different operational scenarios.
+#
+# Author: FlytBase Deconfliction System
+# Last Updated: 2026-01-02
+
+deconfliction_service:
+  # Core Safety Parameters
+  safety_radius: 5.0 # Minimum safe distance between drones (meters)
+  dt:
+    0.1 # Time sampling interval for conflict checks (seconds)
+    # Lower dt = more precise but slower (0.05 = 20Hz, 0.1 = 10Hz)
+
+  # Trajectory Generation Parameters
+  amplitude: 1.0 # Amplitude of sinusoidal altitude variations (meters)
+  frequency: 0.1 # Frequency of sinusoidal altitude variations (Hz)
+
+  # Severity Thresholds
+  critical_threshold_percent: 50 # Severity = critical if min_distance < 50% of safety_radius
+  warning_threshold_percent: 100 # Severity = warning if min_distance < safety_radius
