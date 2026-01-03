@@ -23,7 +23,7 @@ This Python package implements a **UAV Strategic Deconfliction Service** that ac
 Clone the repository and install dependencies using
 
 ```bash
- pip install -r requirements.txt.
+ pip install -r requirements.txt
 ```
 
 ### Run Tests

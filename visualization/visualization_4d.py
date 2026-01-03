@@ -348,10 +348,13 @@ class Trajectory4DAnimator:
         arms = []
         for _ in range(4):  # 4 arms
             arm, = self.ax.plot([], [], [], color=uav.color_arms, linewidth=3, alpha=0.9)
+            arm.set_3d_properties(np.empty((0,)))
             arms.append(arm)
 
         # Props: scatter points
         props = self.ax.scatter([], [], [], c=uav.color_props, s=50, alpha=0.9)
+        props.set_offsets(np.empty((0, 2)))
+        props.set_3d_properties(np.empty((0,)), zdir='z')
 
         return [body] + arms + [props]
 
@@ -379,7 +382,8 @@ class Trajectory4DAnimator:
             arm.set_3d_properties(arm_data[2])
 
         # Update props
-        props.set_offsets(model_data['prop_points'])
+        props.set_offsets(model_data['prop_points'][:, :2])
+        props.set_3d_properties(model_data['prop_points'][:, 2], zdir='z')
 
     def _hide_uav_model(self, uav_artists: List[Any]):
         """Hide the UAV model by setting empty data."""
@@ -391,10 +395,11 @@ class Trajectory4DAnimator:
         # Hide arms
         for arm in [arm1, arm2, arm3, arm4]:
             arm.set_data([], [])
-            arm.set_3d_properties([])
+            arm.set_3d_properties(np.empty((0,)))
 
         # Hide props
-        props.set_offsets([])
+        props.set_offsets(np.empty((0, 2)))
+        props.set_3d_properties(np.empty((0,)), zdir='z')
 
     def _update_plot(self, frame: int):
         """Update plot for given frame."""

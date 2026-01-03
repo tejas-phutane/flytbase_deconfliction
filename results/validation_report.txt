@@ -6,7 +6,7 @@ OVERALL STATISTICS:
   Total Scenarios: 7
   Successful Validations: 7
   Conflict Detection Accuracy: 100.0%
-  Average Processing Time: 0.037s
+  Average Processing Time: 0.038s
   Total Conflicts Detected: 5
   Total Critical Conflicts: 4
   Total Warning Conflicts: 1
@@ -40,7 +40,7 @@ SCENARIO RESULTS:
 ✓ crossing
     Expected Conflict: True
     Actual Conflict: True
-    Processing Time: 0.008s
+    Processing Time: 0.006s
     Conflicts: 1 (Critical: 1, Warnings: 0)
     Safety Score: 0.500
     Recommendation: hold
@@ -56,7 +56,7 @@ SCENARIO RESULTS:
 ✓ complex
     Expected Conflict: True
     Actual Conflict: True
-    Processing Time: 0.194s
+    Processing Time: 0.208s
     Conflicts: 2 (Critical: 2, Warnings: 0)
     Safety Score: 0.000
     Recommendation: hold
@@ -64,7 +64,7 @@ SCENARIO RESULTS:
 ✓ clear
     Expected Conflict: False
     Actual Conflict: False
-    Processing Time: 0.047s
+    Processing Time: 0.042s
     Conflicts: 0 (Critical: 0, Warnings: 0)
     Safety Score: 1.000
     Recommendation: proceed
@@ -72,8 +72,8 @@ SCENARIO RESULTS:
 PERFORMANCE ANALYSIS:
 --------------------------------------------------------------------------------
   Min Time: 0.000s
-  Max Time: 0.194s
-  Avg Time: 0.037s
+  Max Time: 0.208s
+  Avg Time: 0.038s
   Safety Score Range: 0.000 - 1.000
   Average Safety Score: 0.700
 

@@ -9,7 +9,7 @@
 
 ## Table of Contents
 
-1. [Executive Summary](#executive-summary)
+1. [Summary](#summary)
 2. [Problem Definition](#problem-definition)
 3. [Core Concepts](#core-concepts)
 4. [Algorithm Overview](#algorithm-overview)
@@ -22,7 +22,7 @@
 
 ---
 
-## Executive Summary
+## Summary
 
 **What is deconfliction?**
 Deconfliction is the process of detecting and managing conflicts between drone trajectories in shared airspace. Given a primary mission and other drone trajectories, we determine if they will collide and recommend actions.
